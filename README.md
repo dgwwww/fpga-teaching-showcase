@@ -130,7 +130,7 @@ PCIe 这一关练习 BAR/TLP 事务接口，不包含物理层收发器和链路
 
 </details>
 
-[查看管理台与维护案例 →](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/maintenance.html)
+[查看管理台与维护案例 →](https://dgwwww.github.io/dgw-ai-archive/maintenance.html)
 
 站主管理账号用于维护平台，学员继续免注册练习；当前草稿与进度保存方式见下文。
 
@@ -148,7 +148,7 @@ QQ群：**1125010630**
 
 群内可以讨论关卡思路、波形和学习路线。二维码若失效，可搜索群号；具体入群状态以 QQ 提示为准。
 
-发现问题：[提交问题反馈](https://github.com/bvsdehdshfbs300-debug/fpga-teaching-showcase/issues/new?template=bug_report.yml) · 有想法：[提出功能建议](https://github.com/bvsdehdshfbs300-debug/fpga-teaching-showcase/issues/new?template=feature_request.yml)
+发现问题：[提交问题反馈](https://github.com/dgwwww/fpga-teaching-showcase/issues/new?template=bug_report.yml) · 有想法：[提出功能建议](https://github.com/dgwwww/fpga-teaching-showcase/issues/new?template=feature_request.yml)
 
 公开反馈请只附最小复现代码和必要截图，不要提交密码、Token、个人身份信息或不希望公开的作业。
 
@@ -166,7 +166,7 @@ QQ群：**1125010630**
 
 这是地瓜丸持续维护的个人作品。目标很具体：让刚学 FPGA 的人，能把代码、波形和电路现象对起来。
 
-[哔哩哔哩](https://space.bilibili.com/660494383) · [抖音公开课：什么是 FPGA？](https://v.douyin.com/U6EWdiSy7AA/) · [作者 GitHub](https://github.com/bvsdehdshfbs300-debug)
+[哔哩哔哩](https://space.bilibili.com/660494383) · [抖音公开课：什么是 FPGA？](https://v.douyin.com/U6EWdiSy7AA/) · [作者 GitHub](https://github.com/dgwwww)
 
 ---
 

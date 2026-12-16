@@ -47,4 +47,4 @@
 
 ## 遇到问题
 
-先看 [FAQ](FAQ.md)。仍不能解决时，附上关卡名、操作步骤、错误文字与必要截图，在 [GitHub 提交反馈](https://github.com/bvsdehdshfbs300-debug/fpga-teaching-showcase/issues/new?template=bug_report.yml) 或到 QQ 群 **1125010630** 交流。
+先看 [FAQ](FAQ.md)。仍不能解决时，附上关卡名、操作步骤、错误文字与必要截图，在 [GitHub 提交反馈](https://github.com/dgwwww/fpga-teaching-showcase/issues/new?template=bug_report.yml) 或到 QQ 群 **1125010630** 交流。

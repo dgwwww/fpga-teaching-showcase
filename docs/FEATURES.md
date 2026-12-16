@@ -56,4 +56,4 @@
 
 管理端还能查看排队、服务、磁盘和每日数据库备份的完整性校验结果。该功能用于平台维护，不提供学员账号或跨设备云同步。
 
-[查看实际界面与维护案例](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/maintenance.html)
+[查看实际界面与维护案例](https://dgwwww.github.io/dgw-ai-archive/maintenance.html)

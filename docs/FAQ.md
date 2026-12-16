@@ -48,8 +48,8 @@
 
 ## 怎样提出问题或建议？
 
-- [问题反馈](https://github.com/bvsdehdshfbs300-debug/fpga-teaching-showcase/issues/new?template=bug_report.yml)：关卡、步骤、期望与实际结果。
-- [功能建议](https://github.com/bvsdehdshfbs300-debug/fpga-teaching-showcase/issues/new?template=feature_request.yml)：遇到什么困难、希望怎样解决。
+- [问题反馈](https://github.com/dgwwww/fpga-teaching-showcase/issues/new?template=bug_report.yml)：关卡、步骤、期望与实际结果。
+- [功能建议](https://github.com/dgwwww/fpga-teaching-showcase/issues/new?template=feature_request.yml)：遇到什么困难、希望怎样解决。
 - QQ 学习交流群：**1125010630**。
 
 公开提交前检查截图与日志，移除密码、密钥、个人身份和私有作业。不要为了排障先清空所有站点数据。
